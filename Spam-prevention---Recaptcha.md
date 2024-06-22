@@ -1,3 +1,7 @@
+---
+sidebar_position: 5
+---
+
 Atom CMS provides 2 different spam prevention methods, one being Cloudflare Turnstile and the other being Google Recaptcha. It's only possible to have one enabled at a time, and they're both free. 
 
 They both work great, but Turnstile is said to be a bit harder to bypass.
