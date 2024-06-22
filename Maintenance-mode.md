@@ -1,4 +1,4 @@
-As expected Atom CMS comes with a maintenance mode, you can quickly toggle this mode on and off directly through the ```website_settings`` table in your database. Simply locate ``maintenance_enabled`` and set it to ``1`` to turn it on and ``0`` to turn it off.
+As expected Atom CMS comes with a maintenance mode, you can quickly toggle this mode on and off directly through the ``website_settings`` table in your database. Simply locate ``maintenance_enabled`` and set it to ``1`` to turn it on and ``0`` to turn it off.
 
 ### Staff login
 It's also possible to allow certain ranks to login during maintenance, simply adjust the ``min_maintenance_login_rank`` within the ``website_settings`` table and any rank equal or above the specified rank, will then be permitted to login during maintenance.
