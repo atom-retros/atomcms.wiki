@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-    <a href="https://discord.gg/rX3aShUHdg" target="_blank">
+    <a href="https://discord.gg/pP6HyZedAj" target="_blank">
         Join the official Atom CMS Discord server
     </a>
 </div>
